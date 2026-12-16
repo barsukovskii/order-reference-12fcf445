@@ -1,0 +1,33 @@
+{
+  "orderKey": "D2",
+  "orderRef": "76437",
+  "profileKey": "PD2",
+  "source": "app",
+  "mode": "delivery",
+  "state": "courier",
+  "ageMinutes": 65,
+  "items": [
+    {
+      "line": 1,
+      "name": "Бургер с соусом «Рассол»",
+      "rub": 369,
+      "refund": "none"
+    },
+    {
+      "line": 2,
+      "name": "Картофель фри",
+      "rub": 139,
+      "refund": "none"
+    },
+    {
+      "line": 3,
+      "name": "Лимонад",
+      "rub": 109,
+      "refund": "none"
+    }
+  ],
+  "totalRub": 617,
+  "payment": "card",
+  "chargedRub": 617,
+  "refundedOrRequestedRub": 0
+}

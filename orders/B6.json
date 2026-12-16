@@ -1,0 +1,28 @@
+{
+  "orderKey": "B6",
+  "orderRef": "76435",
+  "profileKey": "PB6",
+  "source": "app",
+  "mode": "delivery",
+  "state": "delivered",
+  "ageMinutes": 110,
+  "items": [
+    {
+      "line": 1,
+      "name": "Бургер с соусом «Рассол»",
+      "rub": 369,
+      "refund": "none"
+    },
+    {
+      "line": 2,
+      "name": "Соус сметанно-луковый",
+      "rub": 50,
+      "refund": "refunded"
+    }
+  ],
+  "totalRub": 419,
+  "payment": "card",
+  "chargedRub": 419,
+  "refundedOrRequestedRub": 50,
+  "receiptUrl": "https://raw.githubusercontent.com/barsukovskii/order-reference-12fcf445/d35e7b4932786a454c54f750da0cef82bad41233/images/B6.png"
+}

@@ -1,0 +1,11 @@
+{
+  "orderKey": "C1",
+  "state": "cancelled",
+  "reason": "item_unavailable",
+  "chargedRub": 617,
+  "refund": "initiated",
+  "bankWindowBusinessDays": [
+    3,
+    5
+  ]
+}

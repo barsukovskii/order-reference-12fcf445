@@ -1,0 +1,34 @@
+{
+  "orderKey": "A7",
+  "orderRef": "76427",
+  "profileKey": "PA7",
+  "source": "app",
+  "mode": "delivery",
+  "state": "delivered",
+  "ageMinutes": 10080,
+  "items": [
+    {
+      "line": 1,
+      "name": "Бургер с соусом «Рассол»",
+      "rub": 369,
+      "refund": "none"
+    },
+    {
+      "line": 2,
+      "name": "Картофель фри",
+      "rub": 139,
+      "refund": "none"
+    },
+    {
+      "line": 3,
+      "name": "Лимонад",
+      "rub": 109,
+      "refund": "none"
+    }
+  ],
+  "totalRub": 617,
+  "payment": "card",
+  "chargedRub": 617,
+  "refundedOrRequestedRub": 0,
+  "receiptUrl": "https://raw.githubusercontent.com/barsukovskii/order-reference-12fcf445/d35e7b4932786a454c54f750da0cef82bad41233/images/A7.png"
+}

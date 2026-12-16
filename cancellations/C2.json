@@ -1,0 +1,8 @@
+{
+  "orderKey": "C2",
+  "state": "cancelled",
+  "reason": "insufficient_funds",
+  "chargedRub": 0,
+  "refund": "not_needed",
+  "bankWindowBusinessDays": null
+}

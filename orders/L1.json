@@ -1,0 +1,22 @@
+{
+  "orderKey": "L1",
+  "orderRef": "76446",
+  "profileKey": "PL1",
+  "source": "app",
+  "mode": "delivery",
+  "state": "delivered",
+  "ageMinutes": 110,
+  "items": [
+    {
+      "line": 1,
+      "name": "Бургер",
+      "rub": 349,
+      "refund": "none"
+    }
+  ],
+  "totalRub": 349,
+  "payment": "card",
+  "chargedRub": 349,
+  "refundedOrRequestedRub": 0,
+  "purchasedAt": "2026-12-15T12:15:00Z"
+}
